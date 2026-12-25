@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Основы Python</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">PYTHON START</div>
+
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="theory.html">Теория</a>
+            <a href="examples.html">Примеры</a>
+            <a href="practice.html">Практика</a>
+            <a href="test.html">Тест</a>
+            <a href="author.html">Об авторе</a>
+        </nav>
+    </header>
+    <main class="theory-page">
+        <section class="page-heading">
+            <p class="subtitle">ТВОЙ ПЕРВЫЙ ШАГ В ПРОГРАММИРОВАНИИ</p>
+            <h1>Основы Python</h1>
+            <p>Познакомься с основными понятиями языка и научись создавать свои первые программы.</p>
+        </section>
+        <section class="theory-section">
+            <h2>1. Что такое Python?</h2>
+            <p>Python - это высокоуровневый язык программирования с простым и понятным синтаксисом. Он используется для создания сайтов, разработки приложений, анализа данных и работы с искусственным интеллектом. </p>
+            <p>Главное преимущество Python - его удобстводля начинающих программистов.</p>
+        </section>
+        <section class="theory-section">
+            <h2>2. Переменные и типы данных</h2>
+                     <section class="theory-section">
+    <h2>Основные типы данных Python</h2>
+    <p> В Python существует несколько основных типов данных, которые помогают работать с информацией.</p>
+    <table class="python-table">
+        <thead>
+            <tr>
+                <th>Тип данных</th>
+                <th>Описание</th>
+                <th>Пример</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>int</td>
+                <td>Целые числа</td>
+                <td>15</td>
+            </tr>
+
+            <tr>
+                <td>float</td>
+                <td>Дробные числа</td>
+                <td>3.14</td>
+            </tr>
+
+            <tr>
+                <td>str</td>
+                <td>Текстовые данные</td>
+                <td>"Привет"</td>
+            </tr>
+
+            <tr>
+                <td>bool</td>
+                <td>Логические значения</td>
+                <td>True / False</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+            <p>Переменная - это имя, которое используется для хранения определённого значения.</p>
+            <div class="code-example">
+                <pre>
+name = "Ирина"
+age = 18
+height = 1.70
+is_student = True
+
+print(name)
+print(age)
+                </pre>
+            </div>
+            <p>В Python используются разные типы данных:</p>
+            <ul>
+                <li><b>str</b> - строки (текст);</li>
+                <li><b>int</b> - целые числа;</li>
+                <li><b>float</b> - дробные числа;</li>
+                <li><b>bool</b> - логические значения.</li>
+            </ul>
+        </section>
+        <section class="theory-section">
+            <h2>3. Условные конструкции</h2>
+            <p>Условная конструкция if позволяет программе выполнять разные действия в зависимости от заданного условия.</p>
+            <div class="code-example">
+                <pre>
+age = 18
+
+if age >= 18:
+    print("Доступ разрешён")
+else:
+    print("Доступ запрещён")
+                </pre>
+            </div>
+        </section>
+        <section class="theory-section">
+            <h2>4. Циклы</h2>
+            <p>Циклы используются для многократного выполнения определённых команд. В Python существуют циклы for и while.</p>
+            <div class="code-example">
+                <pre>
+for i in range(1, 6):
+    print(i)
+                </pre>
+            </div>
+            <p> Эта программа выводит числа от 1 до 5. </p>
+        </section>
+        <section class="theory-section">
+            <h2>5. Полезные ресурсы</h2>
+            <p> Для более подробного изучения языка можно воспользоваться официальной документацией:</p>
+            <a href="https://docs.python.org/ru/3/"
+               target="_blank">
+                Документация Python на русском языке 
+            </a>
+        </section>
+        <div class="back-link">
+            <a href="index.html" class="button">
+                Вернуться на главную
+            </a>
+        </div>
+        <section class="theory-section media-section">
+    <h2>Учимся вместе с Python Start!</h2>
+    <p>Посмотри небольшое обучающее видео и познакомься с Python в игровой форме.</p>
+
+    <div class="video-container">
+        <video controls width="100%">
+            <source src="media/python-start.mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+        </video>
+    </div>
+
+    <h3>🎧 Аудиоурок: знакомство с переменными</h3>
+    <p>Послушай короткое объяснение и узнай, как хранить информацию в Python.</p>
+    <audio controls>
+        <source src="media/audio.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+    </audio>
+</section>
+
+<section class="theory-section download-section">
+    <h2>📚 Материалы для обучения</h2>
+    <p>Хочешь повторить основные команды Python? Скачай нашу шпаргалку и используй её во время практики.</p>
+    <a href="content/materials.docx"
+       download
+       class="button">
+        Скачать шпаргалку по Python в Word
+    </a>
+</section>
+    </main>
+    <footer>
+    <p>PYTHON&nbsp;START &mdash; Образовательный проект | Guskova Irina</p>
+    <p>&copy; 2026 Все права защищены</p>
+</footer>
+
+</body>
+</html>

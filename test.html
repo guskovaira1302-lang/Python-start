@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тестирование - Python Start</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">PYTHON START</div>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="theory.html">Теория</a>
+            <a href="examples.html">Примеры</a>
+            <a href="practice.html">Практика</a>
+            <a href="test.html">Тест</a>
+            <a href="author.html">Об авторе</a>
+        </nav>
+    </header>
+
+    <main class="theory-page">
+
+        <section class="page-heading">
+            <p class="subtitle">ПРОВЕРЬ СВОИ ЗНАНИЯ</p>
+            <h1>Тест по Python</h1>
+            <p>Ответь на пять вопросов и узнай, насколько хорошо ты знаешь основы Python.</p>
+        </section>
+
+        <form id="quiz">
+
+            <section class="theory-section question">
+                <h2>1. Что такое Python?</h2>
+
+                <label>
+                    <input type="radio" name="q1" value="a">
+                    Текстовый редактор
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="b">
+                    Язык программирования
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="c">
+                    Операционная система
+                </label>
+            </section>
+
+            <section class="theory-section question">
+                <h2>2. Какая команда выводит информацию на экран?</h2>
+
+                <label>
+                    <input type="radio" name="q2" value="a">
+                    input()
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="b">
+                    print()
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="c">
+                    write()
+                </label>
+            </section>
+
+            <section class="theory-section question">
+                <h2>3. Как обозначается условие в Python?</h2>
+
+                <label>
+                    <input type="radio" name="q3" value="a">
+                    if
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="b">
+                    for
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="c">
+                    print
+                </label>
+            </section>
+
+            <section class="theory-section question">
+                <h2>4. Какой тип данных используется для целых чисел?</h2>
+
+                <label>
+                    <input type="radio" name="q4" value="a">
+                    str
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="b">
+                    float
+                </label>
+
+                <label>
+                    <input type="radio" name="q4" value="c">
+                    int
+                </label>
+            </section>
+
+            <section class="theory-section question">
+                <h2>5. Какой цикл используется для перебора последовательности?</h2>
+
+                <label>
+                    <input type="radio" name="q5" value="a">
+                    if
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="b">
+                    for
+                </label>
+
+                <label>
+                    <input type="radio" name="q5" value="c">
+                    print
+                </label>
+            </section>
+
+            <button type="submit" class="button">
+                Проверить результат
+            </button>
+
+        </form>
+
+        <div id="result" class="result-box"></div>
+
+        <div class="back-link">
+<a href="index.html" class="button">Вернуться на главную</a>
+        </div>
+
+    </main>
+
+    <footer>
+    <p>PYTHON&nbsp;START &mdash; Образовательный проект | Guskova Irina</p>
+    <p>&copy; 2026 Все права защищены</p>
+</footer>
+
+    <script>
+        document.getElementById("quiz").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let answers = {
+                q1: "b",
+                q2: "b",
+                q3: "a",
+                q4: "c",
+                q5: "b"
+            };
+
+            let score = 0;
+            let total = 5;
+
+            for (let question in answers) {
+                let selected = document.querySelector(
+                    'input[name="' + question + '"]:checked'
+                );
+
+                if (selected && selected.value === answers[question]) {
+                    score++;
+                }
+            }
+
+            let result = document.getElementById("result");
+
+            result.innerHTML =
+                "<h2>Твой результат: " + score + " из " + total + "</h2>" +
+                "<p>" +
+                (score === 5
+                    ? "Отличный результат! Ты хорошо знаешь основы Python!"
+                    : score >= 3
+                    ? "Хорошая работа! Продолжай изучать Python."
+                    : "Не расстраивайся! Повтори теорию и попробуй ещё раз.")
+                + "</p>";
+
+            result.style.display = "block";
+
+        });
+    </script>
+
+</body>
+</html>

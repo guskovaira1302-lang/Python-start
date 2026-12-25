@@ -1,0 +1,381 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F3E7;
+    color: #292820;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #292820;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #F2D16B;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #F8F3E7;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #F2D16B;
+}
+
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 90px 10%;
+    background-color: #F2D16B;
+}
+
+.welcome-text {
+    max-width: 600px;
+}
+
+.subtitle {
+    color: #66501D;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.welcome-text p {
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #292820;
+    color: #F8F3E7;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #59491F;
+}
+
+.python-image img {
+    width: 220px;
+}
+
+.advantages {
+    padding: 60px 10%;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+    border: 1px solid #E8DDBF;
+    box-shadow: 0 3px 12px rgba(80, 60, 20, 0.06);
+}
+
+.card h3 {
+    color: #A77B13;
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+.card a {
+    color: #8C6815;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.about-python {
+    padding: 40px 10%;
+    background-color: #EFE5CE;
+}
+
+.about-python p {
+    max-width: 900px;
+}
+footer {
+    background-color: #292820;
+    color: #F8F3E7;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Страница теории */
+
+.theory-page {
+    padding: 50px 10%;
+}
+
+.page-heading {
+    background-color: #F2D16B;
+    padding: 45px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    margin: 10px 0;
+}
+
+.theory-section {
+    background-color: #FFFFFF;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border: 1px solid #E8DDBF;
+}
+
+.theory-section h2 {
+    color: #A77B13;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.theory-section p {
+    margin-bottom: 15px;
+}
+
+.theory-section ul {
+    padding-left: 25px;
+}
+
+.code-example {
+    background-color: #292820;
+    color: #F2D16B;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    overflow-x: auto;
+}
+
+.code-example pre {
+    font-family: Consolas, monospace;
+    font-size: 15px;
+}
+
+.theory-section a {
+    color: #8C6815;
+    font-weight: bold;
+}
+
+.back-link {
+    margin: 35px 0;
+}
+
+/* Страница примеров */
+
+.code-example pre {
+    line-height: 1.8;
+    white-space: pre-wrap;
+}
+
+.theory-section b {
+    color: #8C6815;
+}
+
+/* Практические задания */
+
+.theory-section {
+    transition: transform 0.2s ease;
+}
+
+.theory-section:hover {
+    transform: translateY(-3px);
+}
+
+.theory-section p {
+    margin-bottom: 12px;
+}
+/* Страница тестирования */
+
+.question label {
+    display: block;
+    padding: 10px 15px;
+    margin: 10px 0;
+    background-color: #F8F3E7;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.question label:hover {
+    background-color: #F2D16B;
+}
+
+.question input {
+    margin-right: 10px;
+    accent-color: #A77B13;
+}
+
+#quiz button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.result-box {
+    display: none;
+    background-color: #F2D16B;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.result-box h2 {
+    margin-bottom: 10px;
+}
+/* Страница автора */
+
+.author-card {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.author-photo img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #F2D16B;
+}
+
+.author-info {
+    flex: 1;
+}
+
+.author-info h2 {
+    color: #A77B13;
+}
+/* Мультимедийный раздел */
+
+.media-section {
+    text-align: center;
+}
+
+.video-container {
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+.video-container img {
+    width: 100%;
+    border-radius: 18px;
+    border: 4px solid #F2D16B;
+}
+/* Раздел учебных материалов */
+
+.download-section {
+    text-align: center;
+}
+.download-section .button {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+}
+/* Подсветка активного пункта меню */
+
+nav a.active {
+    color: #A77B13;
+    font-weight: bold;
+    border-bottom: 3px solid #DDAE32;
+    padding-bottom: 5px;
+}
+/* Таблица типов данных */
+
+.python-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #FFFDF7;
+}
+
+.python-table th,
+.python-table td {
+    border: 1px solid #E5D6A9;
+    padding: 12px;
+    text-align: left;
+}
+
+.python-table th {
+    background-color: #F2D16B;
+    color: #292820;
+}
+
+.python-table tr:nth-child(even) {
+    background-color: #F8F3E7;
+}/* Контакты автора */
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-links a {
+    display: inline-block;
+    color: #A77B13;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid #F2D16B;
+    padding-bottom: 4px;
+}
+
+.contact-links a:hover {
+    color: #DDAE32;
+}
+
+.welcome {
+    position: relative;
+}
+
+.welcome-label {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background-color: #F2D16B;
+    color: #292820;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}

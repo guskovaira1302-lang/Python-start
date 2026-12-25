@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Примеры программ — Python Start</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">PYTHON START</div>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="theory.html">Теория</a>
+            <a href="examples.html">Примеры</a>
+            <a href="practice.html">Практика</a>
+            <a href="test.html">Тест</a>
+            <a href="author.html">Об авторе</a>
+        </nav>
+    </header>
+
+    <main class="theory-page">
+
+        <section class="page-heading">
+            <p class="subtitle">УЧИМСЯ НА ПРИМЕРАХ</p>
+            <h1>Примеры программ</h1>
+            <p>Разбираем простые программы и знакомимся с возможностями Python.</p>
+        </section>
+
+        <section class="theory-section">
+            <h2>1. Приветствие пользователя</h2>
+            <p>Программа запрашивает имя и выводит приветствие.</p>
+
+            <div class="code-example">
+                <pre>
+name = input("Как тебя зовут? ")
+print("Привет,", name)
+                </pre>
+            </div>
+
+            <p><b>Результат:</b> Привет, Ирина</p>
+        </section>
+
+        <section class="theory-section">
+            <h2>2. Сложение двух чисел</h2>
+            <p>Пользователь вводит два числа, а программа находит их сумму.</p>
+
+            <div class="code-example">
+                <pre>
+a = int(input("Первое число: "))
+b = int(input("Второе число: "))
+
+result = a + b
+
+print("Сумма:", result)
+                </pre>
+            </div>
+
+            <p><b>Результат:</b> Сумма: 15</p>
+        </section>
+
+        <section class="theory-section">
+            <h2>3. Проверка числа</h2>
+            <p>Программа определяет, является ли число чётным.</p>
+
+            <div class="code-example">
+                <pre>
+number = int(input("Введите число: "))
+
+if number % 2 == 0:
+    print("Число чётное")
+else:
+    print("Число нечётное")
+                </pre>
+            </div>
+
+            <p><b>Результат:</b> Число чётное</p>
+        </section>
+
+        <section class="theory-section">
+            <h2>4. Вывод чисел с помощью цикла</h2>
+            <p>Цикл for позволяет вывести числа от 1 до 5.</p>
+
+            <div class="code-example">
+                <pre>
+for i in range(1, 6):
+    print(i)
+                </pre>
+            </div>
+
+            <p><b>Результат:</b> 1, 2, 3, 4, 5</p>
+        </section>
+
+        <div class="back-link">
+            <a href="index.html" class="button">Вернуться на главную</a>
+        </div>
+
+    </main>
+
+    <footer>
+    <p>PYTHON&nbsp;START &mdash; Образовательный проект | Guskova Irina </p>
+    <p>&copy; 2026 Все права защищены</p>
+</footer>
+
+</body>
+</html>
